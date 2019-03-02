@@ -51,7 +51,6 @@ Semana 1 - Aula 2 e 3 - 22/Fev/2019
 **Exercícios**
 - Resolver Exercícios 1 e 2 (ver Wiki)
 
-
 Leitura:
 
 - [Ecma-335 - Ecma International](https://www.ecma-international.org/publications/files/ECMA-ST/ECMA-335.pdf)
@@ -69,3 +68,34 @@ Leitura:
     
 Essential .NET: Cap. 4 (metadata)
 CLR via C#: Caps. 1 e 2
+
+
+Semana 2 - Aula 5 e 6 - 1/Mar/2019
+====================================
+
+- Interoperabilidade entre linguagens; exemplo envolvendo as linguagens C++/CLI, C# e VB.Net
+  - importância da representação intermédia, metadata, CTS (Common Type System) e dos compiladores .Net
+- _Safe code_, _Verifier_ e ferramenta `PEVerify.exe`
+  - Alteração de código CIL de assembly adicionando um inteiro ao stack de modo a que o stack fique inválido; assemblagem de ficheiros CIL usando `ilasm`
+- Loader (slide 37 de `ave-01-CLI.pdf`)
+- Compilação _Just-In-Time_ (slide 32 de `ave-01-CLI.pdf`)
+- Modelos _unmanaged_ vs._managed_
+  - Cenário 1: usando bibliotecas de ligação estáticas (lib) em C++
+  - Cenário 2: usando bibliotecas de ligação dinâmica (dll) em C++
+  - Cenário 3: modelo _managed_ em C#
+  - Discussão dos problemas de compatibilidade binária existente nos Cenários 1 e 2
+- Introdução ao estudo do _Common Type System_ (CTS)
+  - Distinção entre tipos valor vs, tipos referência e valor vs. instância
+- **T.P.C.** - Resolver exercícios 1 a 4 no Wiki **Exercícios**
+
+Leitura:
+
+- Essential .NET: Cap. 4 (metadata), sec. 4.1 Programming with Type
+- CLR via C#: Caps. 1 e 2
+- [https://blogs.msdn.microsoft.com/ericlippert/2011/11/28/why-have-a-stack/](https://blogs.msdn.microsoft.com/ericlippert/2011/11/28/why-have-a-stack/)
+
+Semana 3 - Aula 7 - 4/Mar/2019
+====================================
+
+- Aula Prática - Laboratório LS 1
+  - Exercícios #1 a #3 do T.P.C.
