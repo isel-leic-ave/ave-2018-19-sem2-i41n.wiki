@@ -135,3 +135,7 @@ Leitura:
 - Essential .NET: Sec. 4.1 Programming with Type, 4.2 Programming Metadata, 4.3 Special Methods
 - CLR Via C#, Ch. 23 - _Assembly Loading_
 
+Semana 4 - Aula 11 e 12 - 15/Mar/2019
+====================================
+
+- Aula Prática para apoio ao Primeiro Trabalho
