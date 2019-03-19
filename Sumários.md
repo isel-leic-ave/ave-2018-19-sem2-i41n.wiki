@@ -139,3 +139,29 @@ Semana 4 - Aula 11 e 12 - 15/Mar/2019
 ====================================
 
 - Aula Prática para apoio ao Primeiro Trabalho
+
+Semana 5 - Aula 13 - 18/Mar/2019
+====================================
+
+- API de Reflexão
+  - _Custom Attributes_; 
+  - Papel dos _custom attributes_ como forma de expressão de intenções
+  - Definição de novos atributos:
+    - Parâmetros de atributos com e sem nome
+    - Persistência dos _custom attributes_ na metadata
+  - `AttributeUsageAttribute` => restrição sobre o `target` e `AllowMultiple`
+  - Comparação entre _custom attibutes_ e anotações Java
+  - Inspeção de _custom attributes_ em tempo de execução
+  - `IsDefined()`, `GetCustomAttribute()` e `GetCustomAttributes()`
+- Resolução do exercício 7 no Wiki **Exercícios**
+
+Leitura:
+
+- Essential .NET: Sec. 4.1 Programming with Type, 4.2 Programming Metadata, 4.3 Special Methods, 4.4 Metadata Extensibility
+
+Semana 5 - Aula 14 e 15 - 22/Mar/2019
+====================================
+
+- Aula Prática - Apoio ao Primeiro Trabalho
+
+
