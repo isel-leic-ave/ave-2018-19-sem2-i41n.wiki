@@ -165,3 +165,13 @@ Semana 5 - Aula 14 e 15 - 22/Mar/2019
 - Aula Prática - Apoio ao Primeiro Trabalho
 
 
+Semana 6 - Aula 16 - 25/Mar/2019
+====================================
+
+- Conclusão do estudo sobre _Custom Attributes_
+ 
+
+Semana 6 - Aula 17 e 18 - 29/Mar/2019
+====================================
+
+- Aula Prática - Apoio ao Primeiro Trabalho
