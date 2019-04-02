@@ -181,8 +181,7 @@ Semana 7 - Aula 19 - 1/Abr/2019
 
 - Coerção de tipos dinâmica, _down-casting_ e _side-casting_
 - Operadores `isinst` e `castclass`
-- Geração de código intermédio (em tempo de execução ou não); motivação; Modelo de objectos de `System.Reflection.Emit`: `AssemblyBuilder`, `ModuleBuilder`, `TypeBuilder`, `MethodBuidler` e `ILGenerator`
-  - Exercício: Gerar em IL uma classe contendo o método `Main` que imprime `"Hello World!"`
+- Geração de código intermédio (em tempo de execução ou não); motivação
 - **T.P.C.** - Resolver exercício 8 no Wiki **Exercícios**
 
 Leitura:
