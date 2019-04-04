@@ -189,3 +189,19 @@ Leitura:
 - Essential .NET: Sec. 4.1 Programming with Type
 - MSDN (`System.Reflection.Emit`)
 
+Semana 7 - Aula 20 e 21 - 5/Abr/2019
+====================================
+
+- Geração de código intermédio (em tempo de execução ou não); motivação; Modelo de objectos de `System.Reflection.Emit`: `AssemblyBuilder`, `ModuleBuilder`, `TypeBuilder`, `MethodBuidler` e `ILGenerator`
+  - Exercício: Gerar em IL uma classe contendo o método `Main` que imprime `"Hello World!"`
+- Geração de código intermédio usando o _namespace_ `System.Reflection.Emit`
+- Implementação de um _logger_ usando emissão de código IL
+- `initobj` e `newobj`
+- _box_ e _unbox_ (introdução)
+
+
+Leitura:
+
+- MSDN (`System.Reflection.Emit`)
+- Essential .NET: Secs. 3.1 Type Fundamentals, 5.1 Objects and Values, 5.2 Vars, Args and Fields, 5.4 Boxing
+
