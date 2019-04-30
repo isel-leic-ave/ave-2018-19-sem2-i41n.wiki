@@ -180,6 +180,7 @@ Semana 7 - Aula 19 - 1/Abr/2019
 ====================================
 
 - Coerção de tipos dinâmica, _down-casting_ e _side-casting_
+- Operadores `is` e `as`
 - Operadores `isinst` e `castclass`
 - Geração de código intermédio (em tempo de execução ou não); motivação
 - **T.P.C.** - Resolver exercício 8 no Wiki **Exercícios**
@@ -220,4 +221,72 @@ Semana 9 - Aula 25 - 15/Abr/2019
 ====================================
 
 - Aula Prática - Apoio ao Segundo Trabalho
+
+Semana 10 - Aula 26 e 27 - 26/Abr/2019
+====================================
+
+- Carregamento dinâmico de _assemblies_
+  - Métodos `Assembly::LoadFrom` e `Assembly::Load`; _probing_; _Global Assembly Cache_; método `GetTypes`
+- Campos `readonly` e `const`
+- Passagem de parâmetros por referência `ref` e `out`
+  - Exemplo de método que realiza a troca de duas _strings_
+  - Detalhe das operações `ldind.ref` e `stind.ref`
+- Métodos com número variável de parâmetros (keyword `params`)
+- _box_ e _unbox_ 
+  - Exemplo com tipo valor implementando métodos de instância
+  - Inexistência de compatibilidade binária entre dois tipos valor definidos pelo utilizador (`struct`)
+
+Leitura:
+
+- CLR Via C#, Ch. 23 - _Assembly Loading_
+- [Best Practices for Assembly Loading](https://docs.microsoft.com/en-us/dotnet/framework/deployment/best-practices-for-assembly-loading) 
+- Essential .NET: Secs. 3.1 Type Fundamentals, 5.1 Objects and Values, 5.2 Vars, Args and Fields, 5.4 Boxing
+
+Semana 11 - Aula 28 - 29/Abr/2019
+====================================
+
+- _box_ e _unbox_
+  - Exemplo
+  - Detalhe das operações `box` e `unbox.any`
+  - Exemplo de como afetar versão _boxed_ localizada no _heap_ usando método de interface
+- `Equals` vs `ReferenceEquals`
+  - Análise de diferentes formas de implementar o método `Equals` e seus problemas na presença de classes derivadas.
+- **T.P.C.** - Resolver exercício  no Wiki **Exercícios**
+
+Leitura:
+
+- Essential .NET: Secs. 3.1 Type Fundamentals, 5.1 Objects and Values, 5.2 Vars, Args and Fields, 5.3 Equivalence vs Identity, 5.4 Boxing
+
+Semana 11 - Aula 29 e 30 - 3/Mai/2019
+====================================
+
+- `Equals` vs `ReferenceEquals`
+  - Exemplo: Análise de diferentes formas de implementar o método `Equals` e seus problemas na presença de classes derivadas.
+- Implementação de igualdade em objetos e valores
+  - Método `Equals` em `System.ValueType`
+  - Cuidados a ter na redefinição do método `Equals`
+- Cuidados a ter na redefinição do método `GetHashCode`
+
+- Compilação JIT, tabela de métodos e _stubs_
+  - Tipo `System.Object` - métodos de instância virtuais (`ToString`, `Equals`, `GetHashCode` e `Finalize`) e não virtuais (`GetType`)
+  - Tabela de métodos e `CORINFO_CLASS_STRUCT`
+  - Convenções de chamada e formas de passagem de parâmetros numa arquitectura IA32: em registos ou no _stack_
+  - Evidenciar o `this` como o 1.º argumento passado a um método de instância
+  - Detalhe do código _assembly_ gerado para despacho estático (endereço do método) e despacho dinâmico (baseado em _offset_ do método)
+  - Métodos de instância requerem uma referência para a instância chamada - _target_;
+- Instruções `call` (despacho estático) e `callvirt` (despacho dinâmico); 
+
+
+Leitura:
+
+- Essential .NET: Secs. 5.3 Equivalence vs Identity
+- Ligações sobre os métodos `Equals` e `GetHashCode`:
+  - [https://stackoverflow.com/questions/5443136/are-two-java-objects-with-same-hashcodes-not-necessarily-equal](https://stackoverflow.com/questions/5443136/are-two-java-objects-with-same-hashcodes-not-necessarily-equal)
+  - [https://docs.oracle.com/javase/tutorial/java/IandI/objectclass.html](https://docs.oracle.com/javase/tutorial/java/IandI/objectclass.html)
+  - [https://stackoverflow.com/questions/7425142/what-is-hashcode-used-for-is-it-unique](https://stackoverflow.com/questions/7425142/what-is-hashcode-used-for-is-it-unique)
+  - [https://stackoverflow.com/questions/263400/what-is-the-best-algorithm-for-an-overridden-system-object-gethashcode](https://stackoverflow.com/questions/263400/what-is-the-best-algorithm-for-an-overridden-system-object-gethashcode)
+  - [https://stackoverflow.com/questions/9009760/implementing-gethashcode-correctly](https://stackoverflow.com/questions/9009760/implementing-gethashcode-correctly)
+  - [https://stackoverflow.com/questions/720177/default-implementation-for-object-gethashcode](https://stackoverflow.com/questions/720177/default-implementation-for-object-gethashcode)
+  - [https://stackoverflow.com/questions/2975612/what-happens-when-hash-collision-happens-in-dictionary-key](https://stackoverflow.com/questions/2975612/what-happens-when-hash-collision-happens-in-dictionary-key)
+- Compilação JIT, tabela de métodos e _stubs_ - D. Box Sec. 6.1 JIT Compilation
 
