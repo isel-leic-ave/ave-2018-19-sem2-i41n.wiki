@@ -251,7 +251,7 @@ Semana 11 - Aula 28 - 29/Abr/2019
   - Exemplo de como afetar versão _boxed_ localizada no _heap_ usando método de interface
 - `Equals` vs `ReferenceEquals`
   - Análise de diferentes formas de implementar o método `Equals` e seus problemas na presença de classes derivadas.
-- **T.P.C.** - Resolver exercício  no Wiki **Exercícios**
+- **T.P.C.** - Resolver exercício 9  no Wiki **Exercícios**
 
 Leitura:
 
