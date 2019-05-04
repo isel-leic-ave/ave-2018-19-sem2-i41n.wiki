@@ -268,14 +268,12 @@ Semana 11 - Aula 29 e 30 - 3/Mai/2019
 - Cuidados a ter na redefinição do método `GetHashCode`
 
 - Compilação JIT, tabela de métodos e _stubs_
-  - Tipo `System.Object` - métodos de instância virtuais (`ToString`, `Equals`, `GetHashCode` e `Finalize`) e não virtuais (`GetType`)
   - Tabela de métodos e `CORINFO_CLASS_STRUCT`
-  - Convenções de chamada e formas de passagem de parâmetros numa arquitectura IA32: em registos ou no _stack_
+  - Tipo `System.Object` - métodos de instância virtuais (`ToString`, `Equals`, `GetHashCode` e `Finalize`) e não virtuais (`GetType`)
   - Evidenciar o `this` como o 1.º argumento passado a um método de instância
-  - Detalhe do código _assembly_ gerado para despacho estático (endereço do método) e despacho dinâmico (baseado em _offset_ do método)
-  - Métodos de instância requerem uma referência para a instância chamada - _target_;
-- Instruções `call` (despacho estático) e `callvirt` (despacho dinâmico); 
-
+  - Instruções `call` (despacho estático) e `callvirt` (despacho dinâmico);  
+    - situações em que compilador gera `call` na chamada a métodos de instância não virtuais
+  - Análise da execução realizada num despacho dinâmico vs. despacho estático
 
 Leitura:
 
