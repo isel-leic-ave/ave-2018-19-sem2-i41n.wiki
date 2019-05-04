@@ -74,8 +74,7 @@ Com as classes do espaço de nomes `Reflection.Emit`...
 (a) ____ é possível acrescentar métodos a classes já existentes.  
 (b) ____ é possível acrescentar novos tipos num assembly existente.  
 (c) ____ é possível gerar mais do que uma definição de um tipo no presente _assembly_ dinâmico.  
-(d) ____ é possível usar um tipo gerado num _assembly_ dinâmico mesmo que não se guarde a referência  
-para a instância de `Type` na altura da geração.  
+(d) ____ é possível usar um tipo gerado num _assembly_ dinâmico mesmo que não se guarde a referência para a instância de `Type` na altura da geração.  
 
 # Exercício 11
 
