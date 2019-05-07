@@ -297,8 +297,6 @@ Semana 12 - Aula 31 - 6/Mai/2019
 - Demonstração da verificação feita por `callvirt`
 - Detalhe do código _assembly_ gerado para despacho estático (endereço do método) e despacho dinâmico (baseado em _offset_ do método)
 - Atributos de métodos: `virtual`, `new` e `override`
-- Exemplos do resultado do _layout_ da tabela de métodos com a utilização dos atributos anteriores
-- Estudo de casos de _redefinição_ (`override`) ou "_esconder_" (`new`) de métodos => efeitos no _layout_ da tabela de métodos e resultado na chamada a esses métodos.
 
 Leitura:
 
