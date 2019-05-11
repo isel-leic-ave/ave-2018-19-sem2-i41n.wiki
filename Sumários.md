@@ -320,6 +320,9 @@ Semana 12 - Aula 32 e 33 - 10/Mai/2019
 - _lambda functions_
   - exemplo
 
+**Exercícios**
+- Resolver Exercício 12 (ver Wiki)
+
 Leitura:
 
 - Compilação JIT, tabela de métodos e _stubs_ - D. Box Sec. 6.1 JIT Compilation
