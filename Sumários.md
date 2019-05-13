@@ -329,3 +329,24 @@ Leitura:
 - Despacho estático vs Dinâmico (`call` e `callvirt` (validação do _target_)) - D. Box Sec. 6.2 Method Invocation
 - Jeffrey Richter's "CLR via C# 4th edition", Cap. 13 Interfaces
 - Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
+
+Semana 13 - Aula 34 - 13/Mai/2019
+====================================
+- Continuação do estudo dos _delegates_
+
+
+Leitura:
+
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
+
+Semana 13 - Aula 35 e 36 - 17/Mai/2019
+====================================
+
+
+- 2ª Parte da Aula: Aula de laboratório para esclarecimento de dúvidas do 3.º Trabalho
+
+
+
+
+
+
