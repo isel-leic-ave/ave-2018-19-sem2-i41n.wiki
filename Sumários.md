@@ -332,18 +332,25 @@ Leitura:
 
 Semana 13 - Aula 34 - 13/Mai/2019
 ====================================
-- Continuação do estudo dos _delegates_
-
+- Continuação do estudo dos delegates
+  - _Delegates_ anónimos e _lambda functions_
+  - _Delegates_ genéricos: `Action`, `Func`, `Predicate` e `Converter`; exemplos.
+- Interfaces `IEnumerable<T>` e `IEnumerator<T>`; Tradução para IL do código `foreach` sobre um enumerável
+- Interface `IDisposable`; 
+- Primitiva `using`;
+- Iteradores _eager_ e _lazy_; keyword `yield`
 
 Leitura:
 
 - Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 12 Generics
+- [The reason why IEnumerator extends IDisposable](https://blogs.msdn.microsoft.com/kcwalina/2005/01/07/the-reason-why-ienumerator-extens-idisposable/)
+
 
 Semana 13 - Aula 35 e 36 - 17/Mai/2019
 ====================================
 
-
-- 2ª Parte da Aula: Aula de laboratório para esclarecimento de dúvidas do 3.º Trabalho
+- Aula de laboratório para esclarecimento de dúvidas do 3.º Trabalho
 
 
 
