@@ -358,16 +358,16 @@ Semana 14 - Aula 37 - 20/Mai/2019
 
 - Implementação das interfaces `IEnumerable<T>` e `IEnumerator<T>`; 
 - Iteradores _eager_ e _lazy_; _keyword_ `yield`; aspetos de implementação de iteradores que usam construção `yield`
-- Representação de _delegates_ em memória; Delegates e reflexão; Propriedades Target e Method
 - _Delegates_ anónimos e _lambda functions_ e _captura de contexto_
-  - análise informal do código gerado quando se usa um _delegate_ anónimo dentro dum método estático
-  - análise do código gerado quando se usa um _delegate_ anónimo dentro de métodos estáticos e de instância; captura de contexto
-  - Co-variância e contra-variância de _delegates_
+  - análise do código gerado quando se usa um _delegate_ anónimo dentro dum método estático
 
 Leitura:
 - Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
 - Jeffrey Richter's "CLR via C# 4th edition", Cap. 12 Generics
 
+Semana 14 - Aula 38 e 39 - 24/Mai/2019
+====================================
 
+- Aula de laboratório para esclarecimento de dúvidas do 3.º Trabalho
 
 
