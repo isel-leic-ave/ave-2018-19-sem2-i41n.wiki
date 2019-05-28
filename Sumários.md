@@ -370,4 +370,46 @@ Semana 14 - Aula 38 e 39 - 24/Mai/2019
 
 - Aula de laboratório para esclarecimento de dúvidas do 3.º Trabalho
 
+Semana 15 - Aula 40 - 27/Mai/2019
+====================================
 
+- Classes `Delegate` e `MulticastDelegate`; método `object DynamicInvoke(params object[] args)`
+- Continuação do estudo dos delegates
+  - _Delegates_ anónimos e _lambda functions_
+    - análise do código gerado quando se usa um _delegate_ anónimo dentro dum método estático
+    - análise do código gerado quando se usa um _delegate_ anónimo dentro de métodos estáticos e de instância; captura de contexto
+  - Co-variância e contra-variância de _delegates_
+- Introdução ao estudo dos Genéricos
+  - tipos e métodos genéricos
+  - constrangimentos usando cláusula `where`
+
+**Exercícios**
+- Resolver Exercício 13 e 14 (ver Wiki)
+
+Leitura:
+
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 12 Generics
+
+Semana 15 - Aula 41 e 42 - 31/Mai/2019
+====================================
+
+- Continuação do estudo dos Genéricos
+  - tipos e métodos genéricos
+  - constrangimentos usando cláusula `where`
+  - _Open_ e _closed types_
+  - Tipos e métodos genéricos
+  - _Delegates_ genéricos
+  - Constrangimentos usando cláusula `where`
+  - Implementação de genéricos na CIL
+  - Tipos anuláveis (_nullable value types_); exemplos
+  - Exercícios com genéricos: `PrintValuesUnder10`, `PrintValuesUnderLimit`; exercícios com _delegates_ genéricos `(TOut Converter<TIn, TOut>(TIn i, TOut, o)`, `void Predicate<T>(T t)`)
+
+- **Segunda parte da aula:** Aula de laboratório para esclarecimento de dúvidas do 3.º Trabalho
+
+Leitura:
+
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 12 Generics
+- [http://mattwarren.org/2017/05/08/Arrays-and-the-CLR-a-Very-Special-Relationship/](http://mattwarren.org/2017/05/08/Arrays-and-the-CLR-a-Very-Special-Relationship/) 
+- [https://stackoverflow.com/questions/5968708/why-array-implements-ilist#](https://stackoverflow.com/questions/5968708/why-array-implements-ilist#) 
+- [https://stackoverflow.com/questions/4482557/what-interfaces-do-all-arrays-implement-in-c](https://stackoverflow.com/questions/4482557/what-interfaces-do-all-arrays-implement-in-c) 
