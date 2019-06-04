@@ -421,20 +421,19 @@ Semana 16 - Aula 43 - 3/Jun/2019
   - Tipos anuláveis (_nullable value types_); exemplos
   - Comparação de implementação de genéricos C# vs. Genéricos Java vs. _templates_ C++
 
-- Métodos de extensão. Tipos anónimos. Tipificação implícita de variáveis locais (_keyword_ `var`). Expressões de interrogação usando LINQ (_Language Integrated Query_) e sua representação usando métodos de extensão.
-
-- Criação e invocação de delegates em IL
-  - Resolução do Exercício #13
 
 Leitura:
 
 - Jeffrey Richter's "CLR via C# 4th edition", Cap. 12 Generics
-- Jeffrey Richter's "CLR via C# 4th edition", Cap. 10 Properties
-- MSDN
-- [SelectMany example](https://msdn.microsoft.com/en-us/library/bb534336(v=vs.110).aspx)
+
 
 Semana 16 - Aula 42 e 43 - 6/Jun/2019
 ====================================
+
+- Métodos de extensão. Tipos anónimos. Tipificação implícita de variáveis locais (_keyword_ `var`). Expressões de interrogação usando LINQ (_Language Integrated Query_) e sua representação usando métodos de extensão.
+
+- Criação e invocação de delegates em IL
+  - Resolução do Exercício #13
 
 - Introdução ao estudo do _Garbage Collector_; o _Heap_; organização em gerações; _root references_; Finalização de objetos; Finalização implícita (método `Finalize`)
   - Aspetos de desempenho de `Finalize`; Finalização explícita (método `Dispose`); Padrão _disposable_; método `GC.SuppressFinalize`
@@ -444,5 +443,8 @@ Semana 16 - Aula 42 e 43 - 6/Jun/2019
 
 Leitura:
 
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 10 Properties
+- MSDN
+- [SelectMany example](https://msdn.microsoft.com/en-us/library/bb534336(v=vs.110).aspx)
 - Jeffrey Richter's "CLR via C# 4th edition", Secções 21.1 e 2 Managed Heap; Secção 21.3 Special Cleanup
 - [The reason why IEnumerator extends IDisposable](https://blogs.msdn.microsoft.com/kcwalina/2005/01/07/the-reason-why-ienumerator-extens-idisposable/)
